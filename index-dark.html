@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroMobility - Brain-Controlled Wheelchair | Revolutionary BCI Technology (Dark Theme)</title>
+    <meta name="description"
+        content="Experience freedom through thought. NeuroMobility's brain-controlled wheelchair uses advanced BCI technology to restore independence and mobility.">
+    <link rel="stylesheet" href="styles-dark.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">NeuroMobility</span>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#technology">Technology</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="cta-button nav-cta" onclick="scrollToSection('pricing')">Get Started</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Think.</span>
+                        <span class="gradient-text">Move.</span>
+                        <span class="gradient-text">Live.</span>
+                    </h1>
+                    <p class="hero-subtitle">Experience freedom through the power of your mind. Our revolutionary
+                        brain-controlled wheelchair technology gives you independence without physical movement.</p>
+                    <div class="hero-buttons">
+                        <button class="cta-button primary" onclick="scrollToSection('pricing')">Order Now</button>
+                        <button class="cta-button secondary" onclick="scrollToSection('technology')">Learn More</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Accuracy</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0.5s</span>
+                            <span class="stat-label">Response Time</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Users Worldwide</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-container">
+                        <img src="hero-wheelchair.png" alt="Brain-Controlled Wheelchair Technology">
+                        <div class="brain-wave-animation"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About NeuroMobility</h2>
+                <p class="section-subtitle">Pioneering the future of assistive mobility technology</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Empowering Lives Through Innovation</h3>
+                    <p>NeuroMobility is at the forefront of brain-computer interface (BCI) technology, developing
+                        cutting-edge solutions that restore independence to individuals with severe mobility challenges.
+                    </p>
+                    <p>Our brain-controlled wheelchair represents years of research in neuroscience, machine learning,
+                        and assistive technology. By translating brain signals into wheelchair commands, we're
+                        eliminating the barriers that have limited mobility for millions worldwide.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="feature-icon">🎓</span>
+                            <div>
+                                <h4>Research-Backed</h4>
+                                <p>Developed in collaboration with leading neuroscience institutions</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">🏆</span>
+                            <div>
+                                <h4>Award-Winning</h4>
+                                <p>Recognized globally for innovation in assistive technology</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">🌍</span>
+                            <div>
+                                <h4>Global Impact</h4>
+                                <p>Improving lives across 25+ countries worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <div class="placeholder-icon">🧠⚡</div>
+                        <p>Brain-Computer Interface Technology</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Revolutionary Features</h2>
+                <p class="section-subtitle">Advanced technology designed for maximum independence</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Mind-Controlled Navigation</h3>
+                    <p>Control movement using only your thoughts. Our advanced EEG sensors detect your brain signals and
+                        translate them into precise wheelchair commands.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Response</h3>
+                    <p>Experience sub-second response times. Our AI processes brain signals instantly, ensuring smooth
+                        and natural control without lag.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Adaptive Learning</h3>
+                    <p>The system learns your unique brain patterns over time, improving accuracy and personalization
+                        with each use.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Safety First</h3>
+                    <p>Multiple safety mechanisms including obstacle detection, emergency stop, and collision avoidance
+                        systems keep you protected.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔋</div>
+                    <h3>Long Battery Life</h3>
+                    <p>All-day operation with our efficient power system. Up to 12 hours of continuous use on a single
+                        charge.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Smart Connectivity</h3>
+                    <p>Connect to your smartphone for system monitoring, diagnostics, and remote assistance through our
+                        dedicated app.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Science Behind the Magic</h2>
+                <p class="section-subtitle">How brain-computer interface technology works</p>
+            </div>
+            <div class="tech-content">
+                <div class="tech-steps">
+                    <div class="tech-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Brain Signal Detection</h3>
+                            <p>Non-invasive EEG sensors positioned on the scalp detect electrical activity from your
+                                brain. These sensors capture the unique patterns created when you think about movement.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="tech-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Signal Processing</h3>
+                            <p>Advanced algorithms filter out noise and identify relevant brain patterns. Our
+                                proprietary AI analyzes these signals in real-time using machine learning models.</p>
+                        </div>
+                    </div>
+                    <div class="tech-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Command Translation</h3>
+                            <p>Recognized brain patterns are instantly translated into specific wheelchair commands:
+                                forward, backward, left, right, and stop.</p>
+                        </div>
+                    </div>
+                    <div class="tech-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Wheelchair Control</h3>
+                            <p>Commands are executed by the wheelchair's motor system with precision control, providing
+                                smooth and natural movement that responds to your thoughts.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-specs">
+                    <h3>Technical Specifications</h3>
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <span class="spec-label">EEG Channels</span>
+                            <span class="spec-value">16-32 channels</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Sampling Rate</span>
+                            <span class="spec-value">256 Hz</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Signal Processing</span>
+                            <span class="spec-value">Real-time AI/ML</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Response Time</span>
+                            <span class="spec-value">&lt; 500ms</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Accuracy Rate</span>
+                            <span class="spec-value">95%+</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Max Speed</span>
+                            <span class="spec-value">8 km/h</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Weight Capacity</span>
+                            <span class="spec-value">150 kg</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Battery Life</span>
+                            <span class="spec-value">12 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Life-Changing Benefits</h2>
+                <p class="section-subtitle">More than mobility - it's independence</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>♿ For Individuals with Quadriplegia</h3>
+                    <p>Regain mobility without relying on physical movement. Perfect for individuals with spinal cord
+                        injuries affecting all four limbs.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🏥 For ALS Patients</h3>
+                    <p>Maintain independence as the disease progresses. Control your environment when physical control
+                        becomes difficult.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>💪 For Neuromuscular Conditions</h3>
+                    <p>Navigate freely without muscle fatigue or strain. Ideal for conditions like muscular dystrophy or
+                        cerebral palsy.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🎓 For Daily Activities</h3>
+                    <p>Return to school, work, and social activities with confidence. Live life on your own terms.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>👨‍👩‍👧 For Caregivers</h3>
+                    <p>Reduce physical strain and support greater independence for your loved ones.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🌟 For Quality of Life</h3>
+                    <p>Experience psychological benefits of regained autonomy and self-determination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Real Stories, Real Impact</h2>
+                <p class="section-subtitle">Hear from our users and their families</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The NeuroMobility wheelchair has given me back my independence. I can
+                        navigate my home, go to the park, and live my life without constantly needing assistance. It's
+                        truly life-changing."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div class="author-info">
+                            <h4>Sarah Rodriguez</h4>
+                            <p>C4-C5 Spinal Cord Injury</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"As someone with ALS, I was losing the ability to control traditional
+                        wheelchairs. This technology allowed me to maintain my mobility and dignity. The team's support
+                        has been exceptional."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>ALS Patient, 3 years</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Watching my daughter use the NeuroMobility wheelchair for the first
+                        time brought tears to my eyes. She can now go to school independently and play with her friends.
+                        Thank you for giving her this freedom."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JP</div>
+                        <div class="author-info">
+                            <h4>Jennifer Patterson</h4>
+                            <p>Parent of user with Cerebral Palsy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-subtitle">Flexible options to meet your needs and budget</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Standard</h3>
+                        <p>Essential brain-controlled mobility</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">12,999</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 16-channel EEG system</li>
+                        <li>✓ Basic AI training</li>
+                        <li>✓ Standard wheelchair base</li>
+                        <li>✓ 8-hour battery life</li>
+                        <li>✓ 1-year warranty</li>
+                        <li>✓ Basic support package</li>
+                        <li>✓ Mobile app access</li>
+                    </ul>
+                    <button class="pricing-button" onclick="openBuyModal('Standard', 12999)">Order Now</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>Advanced features for daily use</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">18,999</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 32-channel EEG system</li>
+                        <li>✓ Advanced AI with adaptive learning</li>
+                        <li>✓ Premium wheelchair base</li>
+                        <li>✓ 12-hour battery life</li>
+                        <li>✓ 3-year warranty</li>
+                        <li>✓ Priority support package</li>
+                        <li>✓ Mobile app with analytics</li>
+                        <li>✓ Obstacle detection system</li>
+                        <li>✓ Custom training sessions</li>
+                    </ul>
+                    <button class="pricing-button primary" onclick="openBuyModal('Professional', 18999)">Order
+                        Now</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For institutions & research</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">24,999</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 32-channel research-grade EEG</li>
+                        <li>✓ Full AI customization</li>
+                        <li>✓ Medical-grade wheelchair</li>
+                        <li>✓ 15-hour battery life</li>
+                        <li>✓ 5-year warranty</li>
+                        <li>✓ 24/7 dedicated support</li>
+                        <li>✓ Full analytics dashboard</li>
+                        <li>✓ Advanced safety systems</li>
+                        <li>✓ On-site training & installation</li>
+                        <li>✓ API access for research</li>
+                        <li>✓ Quarterly maintenance</li>
+                    </ul>
+                    <button class="pricing-button" onclick="openBuyModal('Enterprise', 24999)">Contact Sales</button>
+                </div>
+            </div>
+            <div class="financing-info">
+                <p>💳 <strong>Financing Available:</strong> Pay as low as $350/month with approved credit</p>
+                <p>🏥 <strong>Insurance:</strong> Many insurance plans cover part or all of the cost. We assist with
+                    claims.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How does brain-controlled technology work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our system uses EEG sensors to detect electrical signals from your brain. When you think
+                            about moving in a certain direction, your brain produces specific patterns of electrical
+                            activity. Our AI algorithms recognize these patterns and translate them into wheelchair
+                            commands in real-time.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is the technology safe?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. Our EEG technology is completely non-invasive – it only reads brain signals,
+                            never stimulates the brain. The wheelchair includes multiple safety features including
+                            obstacle detection, automatic braking, and an emergency stop button. All systems are
+                            FDA-compliant and extensively tested.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How long does it take to learn to use the system?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most users can perform basic navigation within 2-3 training sessions. Our adaptive AI learns
+                            your unique brain patterns, improving accuracy over time. We provide comprehensive training
+                            and support to ensure you're comfortable and confident.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Who can benefit from this technology?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our wheelchair is designed for individuals with severe mobility impairments including
+                            quadriplegia, ALS, muscular dystrophy, cerebral palsy, and other neuromuscular conditions
+                            that make traditional wheelchair control difficult or impossible.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Does insurance cover the cost?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Many insurance plans and Medicare cover durable medical equipment including wheelchairs.
+                            Coverage varies by plan and location. Our team works with you to submit necessary
+                            documentation and maximize your insurance benefits.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What kind of maintenance is required?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Minimal maintenance is required. Regular charging, cleaning of EEG sensors, and periodic
+                            software updates. We recommend annual professional servicing, which is included with
+                            Professional and Enterprise plans.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I try it before purchasing?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer demo sessions at our facilities and partner clinics. Contact us to schedule a
+                            demonstration and experience the technology firsthand.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What's included in the warranty?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our warranty covers all hardware components, software, and workmanship. This includes the EEG
+                            system, wheelchair motors, battery, and control systems. Extended warranties and service
+                            plans are available.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have questions? We're here to help</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Innovation Drive<br>Silicon Valley, CA 94025<br>United States</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@neuromobility.com<br>support@neuromobility.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri: 9AM - 6PM PST</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div>
+                            <h4>Live Chat</h4>
+                            <p>Available 24/7 for urgent support</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="demo">Request a Demo</option>
+                                <option value="pricing">Pricing Information</option>
+                                <option value="insurance">Insurance Questions</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🧠</span>
+                        <span class="logo-text">NeuroMobility</span>
+                    </div>
+                    <p>Pioneering brain-controlled mobility solutions for a more independent future.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Training</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FDA Compliance</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NeuroMobility Technologies. All rights reserved.</p>
+                <p>Medical device classification pending FDA approval. Not available in all regions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Buy Modal -->
+    <div id="buyModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBuyModal()">&times;</button>
+            <h2>Complete Your Order</h2>
+            <p class="modal-subtitle">You're one step closer to independence</p>
+            <form id="buyForm" onsubmit="handleBuySubmit(event)">
+                <input type="hidden" id="selectedPlan" name="plan">
+                <input type="hidden" id="selectedPrice" name="price">
+
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-item">
+                        <span>Plan:</span>
+                        <span id="displayPlan"></span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price:</span>
+                        <span id="displayPrice"></span>
+                    </div>
+                </div>
+
+                <h3>Personal Information</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="buyFirstName">First Name *</label>
+                        <input type="text" id="buyFirstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyLastName">Last Name *</label>
+                        <input type="text" id="buyLastName" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="buyEmail">Email Address *</label>
+                    <input type="email" id="buyEmail" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="buyPhone">Phone Number *</label>
+                    <input type="tel" id="buyPhone" required>
+                </div>
+
+                <h3>Shipping Address</h3>
+                <div class="form-group">
+                    <label for="buyAddress">Street Address *</label>
+                    <input type="text" id="buyAddress" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="buyCity">City *</label>
+                        <input type="text" id="buyCity" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyState">State *</label>
+                        <input type="text" id="buyState" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="buyZip">ZIP Code *</label>
+                        <input type="text" id="buyZip" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyCountry">Country *</label>
+                        <input type="text" id="buyCountry" required>
+                    </div>
+                </div>
+
+                <h3>Payment Options</h3>
+                <div class="payment-options">
+                    <label class="radio-option">
+                        <input type="radio" name="paymentType" value="full" checked>
+                        <span>Pay in Full</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="paymentType" value="financing">
+                        <span>Financing (from $350/month)</span>
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="paymentType" value="insurance">
+                        <span>Insurance Claim Assistance</span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" required>
+                        <span>I agree to the Terms of Service and Privacy Policy</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="cta-button primary full-width">Complete Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
